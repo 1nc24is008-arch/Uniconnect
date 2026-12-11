@@ -1,0 +1,6 @@
+{
+  "name": "UniConnect — Nagarjuna University Portal",
+  "description": "UniConnect – An Intelligent University Management Portal for Nagarjuna University covering academics, attendance, examinations, fees, grievances, and administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
